@@ -22,7 +22,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House",
     "detailsEn": "Approximate lot dimensions: 17.5 m front, 12 m side, and 10 m rear; irregular area. Three bedrooms. The basement studio (6 x 7 m) includes a bedroom, bathroom, kitchen, and patio; it can be rented for COP $380,000. Underground 3,000-liter water tank. The property has a patio and an irregular 3-meter slab area. Connected to water, electricity, and natural gas.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000011"
   },
   {
     "id": "lote",
@@ -46,7 +47,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "6 x 12 m lot with paved roads, sewer, electricity, water supply, and an individual public deed.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000012"
   },
   {
     "id": "lote-urbano",
@@ -69,7 +71,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lot for sale in the Altos de Arenitas development. It has electricity, water, sewer service, and paved roads, as well as an individual public deed.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000013"
   },
   {
     "id": "lote-en-villa-hanna",
@@ -94,7 +97,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lot in Villa Hanna gated community, 10 minutes from town. The community facade is being completed before construction. Water, electricity, sewer service, and an individual public deed are included.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000014"
   },
   {
     "id": "casa-lote",
@@ -118,7 +122,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House and Lot",
     "detailsEn": "House lot with a public deed, 10 minutes from the town square. Water, sewer service, and electricity are available. The walls are built and the floor is concrete.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000015"
   },
   {
     "id": "bosa-recreo",
@@ -149,7 +154,8 @@
     "cityEn": "Bogotá",
     "typeEn": "Apartment",
     "detailsEn": "Includes a fitted kitchen, three bedrooms, and one bathroom.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000016"
   },
   {
     "id": "lote-7249aa",
@@ -173,7 +179,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Distressed sale of an urban lot near the Brío gas station in El Carmen de Apicalá. It has water supply, sewer service, electricity, and an individual public deed.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000017"
   },
   {
     "id": "lote-35-y-36",
@@ -215,7 +222,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lots 35 and 36 are for sale separately in the Caracolí development in El Carmen de Apicalá. Each lot measures 732 m². The development has a swimming pool and shared social areas.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000018"
   },
   {
     "id": "casa-8",
@@ -240,7 +248,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House",
     "detailsEn": "House for sale in Pueblito Español, El Carmen de Apicalá, Tolima. It has 105 m² of built area (6 x 17.5 m), water, electricity, natural gas, three bedrooms, two bathrooms, a fitted kitchen, living and dining rooms, laundry patio, garage, and a covered slab area. Excellent finishes and a strong structure. Centrally located in an area with strong appreciation potential. Documents are ready for transfer.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000019"
   },
   {
     "id": "casa-en-villa-nelly",
@@ -271,7 +280,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House",
     "detailsEn": "House in Villa Nelly with a public deed, natural gas, water supply, sewer service, and paved roads. Access is via a pedestrian street. Single-story home. Socioeconomic stratum 2.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000020"
   },
   {
     "id": "lote-f8ea34",
@@ -298,7 +308,8 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lot for sale in the La Colina development. It has water supply, electricity, sewer service, and paved roads. Free construction.",
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000021"
   },
   {
     "id": "finca-san-rafael",
@@ -334,7 +345,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 0,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000022"
   },
   {
     "id": "apartamento-en-venta-melgar",
@@ -398,7 +410,8 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 79,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000023"
   },
   {
     "id": "casa-en-venta-en-club-puerto-penalisa",
@@ -431,7 +444,8 @@
     "bedrooms": 2,
     "bathrooms": 2,
     "area": 980,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000024"
   },
   {
     "id": "casa-en-venta-en-club-puerto-penalisa-ca1ae7",
@@ -478,7 +492,8 @@
     "bedrooms": 4,
     "bathrooms": 5,
     "area": 1800,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000025"
   },
   {
     "id": "lote-colinas-de-marantha",
@@ -505,7 +520,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 600,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000026"
   },
   {
     "id": "lote-ubicado-en-guayata",
@@ -542,7 +558,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 0,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000027"
   },
   {
     "id": "proyecto-valle-de-el-carmen",
@@ -566,7 +583,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 200,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000028"
   },
   {
     "id": "lote-caracoli",
@@ -595,7 +613,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000029"
   },
   {
     "id": "casa-en-portal-del-lago",
@@ -624,7 +643,8 @@
     "bedrooms": 2,
     "bathrooms": 1,
     "area": 65,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000030"
   },
   {
     "id": "casa-portal-del-lago",
@@ -663,7 +683,8 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 120,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000031"
   },
   {
     "id": "se-vende-propiedad-de-2-pisos-5-unidades-independientes",
@@ -699,7 +720,8 @@
     "bedrooms": 6,
     "bathrooms": 3,
     "area": 130,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000032"
   },
   {
     "id": "lote-pentagono-de-arenitas",
@@ -723,7 +745,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000033"
   },
   {
     "id": "lote-en-lagos-de-arenitas-100-m2",
@@ -747,7 +770,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 100,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000034"
   },
   {
     "id": "bahia-solero-alicante",
@@ -783,7 +807,8 @@
     "bedrooms": 4,
     "bathrooms": 2,
     "area": 57,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000035"
   },
   {
     "id": "lagos-del-olimpo",
@@ -815,7 +840,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000036"
   },
   {
     "id": "casa-en-altos-de-arenitas-aab60d",
@@ -845,7 +871,8 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000037"
   },
   {
     "id": "chalet-bugambiles",
@@ -879,7 +906,8 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 0,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000038"
   },
   {
     "id": "chale-portal-del-lago",
@@ -932,7 +960,8 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 600,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000039"
   },
   {
     "id": "lote-1-mz-1",
@@ -958,6 +987,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 60,
-    "areaHectares": 0.0
+    "areaHectares": 0,
+    "referenceCode": "000040"
   }
 ]
