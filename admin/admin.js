@@ -169,9 +169,11 @@
       const description = document.createElement("div");
       const title = document.createElement("h3");
       title.textContent = project.title;
+      const reference = document.createElement("p");
+      reference.textContent = `Código: ${project.referenceCode || ""}`;
       const summary = document.createElement("p");
       summary.textContent = project.summary || "";
-      description.append(title, summary);
+      description.append(title, reference, summary);
       const edit = document.createElement("button");
       edit.type = "button";
       edit.className = "button button-quiet";
