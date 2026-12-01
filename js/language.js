@@ -32,7 +32,7 @@
     "← Volver a propiedades": "← Back to properties", "Características": "Features", "Ver detalles ↗": "View details ↗",
     "Acceso de trabajadores": "Team Login", "Encuentra tu propiedad": "Find a Property",
     "Departamento": "Department", "Ciudad": "City", "Tipo": "Type", "Precio máximo": "Maximum Price",
-    "Buscar": "Search", "Casa": "House", "Casa lote": "House and Lot", "Apartamento": "Apartment",
+    "Buscar": "Search", "Casa": "House", "Casa lote": "House and Lot", "Quinta": "Country House", "Chalet": "Chalet", "Apartamento": "Apartment",
     "Lote": "Lot", "Finca": "Country Estate", "Bodega": "Warehouse", "Local comercial": "Commercial Space",
     "Local": "Commercial Space", "Tipo de inmueble": "Property Type", "Inmueble": "Property",
     "Ver más": "View Details", "No encontramos propiedades con esos filtros.": "No properties match those filters.",
