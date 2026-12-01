@@ -17,12 +17,15 @@
     image.alt = project.title || "Proyecto inmobiliario";
     const title = document.createElement("h3");
     title.textContent = project.title || "Proyecto inmobiliario";
+    const reference = document.createElement("p");
+    reference.className = "codigo-referencia";
+    reference.textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código"}: ${project.referenceCode || ""}`;
     const summary = document.createElement("p");
     summary.textContent = project.summary || "Conoce los detalles de este proyecto.";
     const prompt = document.createElement("span");
     prompt.className = "ver-detalle";
     prompt.textContent = window.siteText("Ver detalles ↗");
-    link.append(image, title, summary, prompt);
+    link.append(image, title, reference, summary, prompt);
     const shareImage = (project.images || [])[0];
     const shareUrl = window.sharePageUrl("proyectos", project.id, shareImage);
     const share = window.createShareActions(project.title || "Proyecto inmobiliario", shareUrl, shareImage);
