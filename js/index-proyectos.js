@@ -22,6 +22,9 @@
         image.alt = project.title || "Proyecto inmobiliario";
         const title = document.createElement("h3");
         title.textContent = project.title || "Proyecto inmobiliario";
+        const reference = document.createElement("p");
+        reference.className = "codigo-referencia";
+        reference.textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código"}: ${project.referenceCode || ""}`;
         const summary = document.createElement("p");
         summary.textContent = project.summary || window.siteText("Conoce nuestros proyectos.");
         const gallery = document.createElement("div");
@@ -35,7 +38,7 @@
         const link = document.createElement("a");
         link.className = "card-proyecto-link";
         link.href = `proyecto.html?id=${encodeURIComponent(project.id)}`;
-        link.append(image, title, summary, gallery);
+        link.append(image, title, reference, summary, gallery);
         const shareImage = (project.images || [])[0];
         const shareUrl = window.sharePageUrl("proyectos", project.id, shareImage);
         const share = window.createShareActions(project.title || "Proyecto inmobiliario", shareUrl, shareImage);
