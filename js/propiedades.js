@@ -32,6 +32,9 @@
       image.addEventListener("error", () => { image.src = "logo.jpeg"; }, { once: true });
       const title = document.createElement("h3");
       title.textContent = property.title || "Propiedad en venta";
+      const reference = document.createElement("p");
+      reference.className = "codigo-referencia";
+      reference.textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código"}: ${property.referenceCode || ""}`;
       const type = document.createElement("p");
       type.className = "tipo-propiedad";
       type.textContent = property.type || "Inmueble";
@@ -48,7 +51,7 @@
       const shareImage = (property.images || [])[0];
       const shareUrl = window.sharePageUrl("propiedades", property.id, shareImage);
       const share = window.createShareActions(property.title || "Propiedad en venta", shareUrl, shareImage);
-      card.append(price, image, title, type, location, summary, link, share);
+      card.append(price, image, title, reference, type, location, summary, link, share);
       grid.append(card);
     });
     status.textContent = window.siteLanguage() === "en"
