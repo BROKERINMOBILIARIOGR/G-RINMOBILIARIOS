@@ -11,6 +11,7 @@
     const visible = window.localizeListing(property, "properties", translations);
     document.title = `${visible.title} | ${window.siteLanguage() === "en" ? "Broker Real Estate G&R" : "Broker Inmobiliario G&R"}`;
     document.getElementById("detalle-titulo").textContent = visible.title || window.siteText("Propiedad en venta");
+    document.getElementById("detalle-codigo").textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código de referencia"}: ${property.referenceCode || ""}`;
     document.getElementById("detalle-ubicacion").textContent = [visible.city, visible.department].filter(Boolean).join(", ");
     document.getElementById("detalle-tipo").textContent = visible.type || window.siteText("Inmueble");
     document.getElementById("detalle-precio").textContent = money(property.price);
