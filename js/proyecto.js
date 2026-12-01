@@ -10,6 +10,7 @@
     const visible = window.localizeListing(project, "projects", translations);
     document.title = `${visible.title} | ${window.siteLanguage() === "en" ? "Broker Real Estate G&R" : "Broker Inmobiliario G&R"}`;
     document.getElementById("detalle-titulo").textContent = visible.title || window.siteText("Proyecto inmobiliario");
+    document.getElementById("detalle-codigo").textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código de referencia"}: ${project.referenceCode || ""}`;
     document.getElementById("detalle-ubicacion").textContent = visible.location || "";
     document.getElementById("detalle-precio").textContent = visible.price || "";
     document.getElementById("detalle-resumen").textContent = visible.summary || "";
