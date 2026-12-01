@@ -20,7 +20,8 @@
       "Images/proyectos/lagos-del-olimpo/c068f85cb9024d569d33e5c110476665.jpg",
       "Images/proyectos/lagos-del-olimpo/470c46b92e6844aeb62cfaeb9e74e5ce.jpg"
     ],
-    "featured": true
+    "featured": true,
+    "referenceCode": "000001"
   },
   {
     "id": "oasis-del-olimpo",
@@ -35,7 +36,8 @@
       "Images/oasis/todo.jpg",
       "Images/oasis/arribaoasis.jpg"
     ],
-    "featured": true
+    "featured": true,
+    "referenceCode": "000002"
   },
   {
     "id": "fincas-del-paso",
@@ -55,7 +57,8 @@
       "Images/proyectos/fincas-del-paso/6eb1e6438b764a2282246760fad1982d.jpg",
       "Images/proyectos/fincas-del-paso/a05f9597649a4b6698a5b2e9c5b1ed97.jpg"
     ],
-    "featured": true
+    "featured": true,
+    "referenceCode": "000003"
   },
   {
     "id": "brisas-del-rio",
@@ -88,7 +91,8 @@
       "Images/proyectos/brisas-del-rio/05701bcc9da5429380b9524ce852dc57.jpg",
       "Images/proyectos/brisas-del-rio/51454ace28d04392bd14b316d164595b.jpeg"
     ],
-    "featured": false
+    "featured": false,
+    "referenceCode": "000004"
   },
   {
     "id": "parcelacion",
@@ -105,7 +109,8 @@
       "Images/proyectos/parcelacion/d5c7fa07ecd54211a1f985136153887f.jpg",
       "Images/proyectos/parcelacion/877c1ecbe74548af9ee380e7d3c40df1.jpg"
     ],
-    "featured": false
+    "featured": false,
+    "referenceCode": "000005"
   },
   {
     "id": "fincas-del-olimpo",
@@ -119,7 +124,8 @@
       "Images/proyectos/fincas-del-olimpo/a51caa2bc32848f7bbe335ace3e9690c.png",
       "Images/proyectos/fincas-del-olimpo/aa82b109cc704f1e8ef6088d784f9295.png"
     ],
-    "featured": false
+    "featured": false,
+    "referenceCode": "000006"
   },
   {
     "id": "villas-del-olimpo",
@@ -150,7 +156,8 @@
       "Images/proyectos/villas-del-olimpo/32dd2a40a2e44d8587d2d7669e503ebe.png",
       "Images/proyectos/villas-del-olimpo/d60e0e95119e4cc19f3ecdff145029c7.jpg"
     ],
-    "featured": false
+    "featured": false,
+    "referenceCode": "000007"
   },
   {
     "id": "reserva-de-montecarlo",
@@ -191,7 +198,8 @@
       "Free construction",
       "Wildlife, native plants, and green spaces",
       "Pools, padel, lakes, and shared areas"
-    ]
+    ],
+    "referenceCode": "000008"
   },
   {
     "id": "bethel-campestre",
@@ -236,7 +244,8 @@
       "- Gazebo/Kiosk.",
       "- Children's playground.",
       "- Swimming pool."
-    ]
+    ],
+    "referenceCode": "000009"
   },
   {
     "id": "providencia",
@@ -285,6 +294,7 @@
       "- *Tejo* court.",
       "- Beach-style pool.",
       "- Natural pool."
-    ]
+    ],
+    "referenceCode": "000010"
   }
 ]
