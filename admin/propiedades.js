@@ -115,10 +115,12 @@
       const description = document.createElement("div");
       const title = document.createElement("h3");
       title.textContent = property.title;
+      const reference = document.createElement("p");
+      reference.textContent = `Código: ${property.referenceCode || ""}`;
       const summary = document.createElement("p");
       const price = new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(property.price || 0);
       summary.textContent = (property.type || "Inmueble") + " · " + (property.city || "") + ", " + (property.department || "") + " · " + price;
-      description.append(title, summary);
+      description.append(title, reference, summary);
       const actions = document.createElement("div");
       actions.className = "project-actions";
       const edit = document.createElement("button");
