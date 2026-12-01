@@ -933,5 +933,31 @@
     "bathrooms": 2,
     "area": 600,
     "areaHectares": 0.0
+  },
+  {
+    "id": "lote-1-mz-1",
+    "images": [
+      "Images/propiedades/lote-1-mz-1/7720830b9c9449ebb8a213b7699b8a3f.jpg",
+      "Images/propiedades/lote-1-mz-1/80d92b824c684866b60ac5760b4d407a.jpg",
+      "Images/propiedades/lote-1-mz-1/4ad557a2594c45a9ae8ebb2d867a8f53.jpg",
+      "Images/propiedades/lote-1-mz-1/f349231658de4c2bb53c19f4f2a000cc.jpg"
+    ],
+    "title": "Lote 1 MZ 1",
+    "department": "Tolima",
+    "city": "Carmen de apicala",
+    "type": "Lote",
+    "price": 35000000,
+    "summary": "Se vende excelente lote en 35 millones. En la urbanización Portal del lago",
+    "details": "Se vende excelente lote en 35 millones. En la urbanización Portal del lago.\nLas amenidades son:\nPiscina \nZona BBQ\nParque infantil \nZonas de parqueo",
+    "titleEn": "Lot 1 MZ 1",
+    "summaryEn": "Excellent lot for sale for 35 million, located in the Portal del Lago development.",
+    "departmentEn": "Tolima",
+    "cityEn": "Carmen de apicala",
+    "typeEn": "Lots",
+    "detailsEn": "Excellent lot for sale for 35 million, located in the Portal del Lago residential development.\nAmenities include:\nSwimming pool\nBBQ area\nChildren’s playground\nParking areas",
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "area": 60,
+    "areaHectares": 0.0
   }
 ]
