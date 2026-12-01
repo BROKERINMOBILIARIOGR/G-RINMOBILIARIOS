@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 from contextlib import contextmanager
+from functools import wraps
 import html
 import hashlib
 import hmac
@@ -17,6 +18,7 @@ import socket
 import sqlite3
 import sys
 import time
+import threading
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -39,6 +41,15 @@ MAX_IMAGES = 5
 SESSION_TTL = 12 * 60 * 60
 PASSWORD_ROUNDS = 500_000
 LOGIN_FAILURES: dict[str, list[float]] = {}
+REFERENCE_CODE_LOCK = threading.Lock()
+
+
+def serialize_reference_code_assignments(function):
+    @wraps(function)
+    def wrapped(self, body):
+        with REFERENCE_CODE_LOCK:
+            return function(self, body)
+    return wrapped
 
 
 def read_dotenv() -> None:
@@ -127,6 +138,15 @@ def safe_json_properties() -> list[dict]:
         return value if isinstance(value, list) else []
     except (OSError, json.JSONDecodeError):
         return []
+
+
+def next_reference_code(projects: list[dict], properties: list[dict]) -> str:
+    existing = [
+        str(item.get("referenceCode", ""))
+        for item in [*projects, *properties]
+        if str(item.get("referenceCode", "")).isdigit()
+    ]
+    return f"{max((int(code) for code in existing), default=0) + 1:06d}"
 
 
 def write_properties(properties: list[dict]) -> bytes:
@@ -696,6 +716,7 @@ class Handler(BaseHTTPRequestHandler):
                 connection.execute("DELETE FROM sessions WHERE token_hash=?", (hashlib.sha256(token.encode()).hexdigest(),))
         return self.reply(200, {"loggedOut": True})
 
+    @serialize_reference_code_assignments
     def save_project(self, body: dict):
         title = str(body.get("title", "")).strip()[:120]
         summary = str(body.get("summary", "")).strip()[:500]
@@ -721,7 +742,8 @@ class Handler(BaseHTTPRequestHandler):
             used = {item.get("id") for item in projects}
             if identifier in used:
                 identifier = f"{identifier}-{uuid.uuid4().hex[:6]}"
-            project = {"id": identifier, "images": [], "featured": False}
+            project = {"id": identifier, "images": [], "featured": False,
+                       "referenceCode": next_reference_code(projects, safe_json_properties())}
 
         uploads = body.get("images", [])
         if not isinstance(uploads, list) or len(uploads) > MAX_IMAGES:
@@ -811,6 +833,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(202, {"saved": True, "published": False, "project": project,
                                     "error": f"El proyecto quedó guardado en este computador, pero falta publicarlo en GitHub: {error}"})
 
+    @serialize_reference_code_assignments
     def save_property(self, body: dict):
         title = str(body.get("title", "")).strip()[:120]
         department = str(body.get("department", "")).strip()[:80]
@@ -842,7 +865,8 @@ class Handler(BaseHTTPRequestHandler):
             used = {entry.get("id") for entry in properties}
             if identifier in used:
                 identifier = f"{identifier}-{uuid.uuid4().hex[:6]}"
-            item = {"id": identifier, "images": []}
+            item = {"id": identifier, "images": [],
+                    "referenceCode": next_reference_code(safe_json_projects(), properties)}
         uploads = body.get("images", [])
         if not isinstance(uploads, list) or len(uploads) > MAX_IMAGES:
             raise ValueError("Puedes subir hasta cinco imágenes por envío.")
