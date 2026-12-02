@@ -1031,5 +1031,33 @@
     "bathrooms": 0,
     "area": 300,
     "areaHectares": 0.0
+  },
+  {
+    "id": "casa-simon-bolivar",
+    "images": [
+      "Images/propiedades/casa-simon-bolivar/e04ac1cb4d3542d0b6186c61bcf7b68b.jpg",
+      "Images/propiedades/casa-simon-bolivar/610fb1b55be24987869606daa5a827a0.jpg",
+      "Images/propiedades/casa-simon-bolivar/488c234820a044de96a6b316aa071597.jpg",
+      "Images/propiedades/casa-simon-bolivar/8df1aa26a289477f849de579ea84d4d7.jpg",
+      "Images/propiedades/casa-simon-bolivar/0b8de150c5b844f0823cf0e79cd82f62.jpg"
+    ],
+    "referenceCode": "000042",
+    "title": "Casa Simon Bolivar",
+    "department": "Tolima",
+    "city": "Carmen de apicala",
+    "type": "Casa",
+    "price": 280000000,
+    "summary": "Se vende casa estrato dos con 2 apartamentos independientes",
+    "details": "Invierte en una propiedad esquinera con 2 apartamentos totalmente independientes.\n2 cocinas\n2baños\n5habitaciones\n\n14.20 de frente con 10.50 de fondo\nla propiedad es estrato 2\ngenera renta mensual de 1200000 aproximadamente.",
+    "titleEn": "House for sale (stratum 2) with 2 independent apartments",
+    "summaryEn": "Invest in a corner property featuring 2 completely independent apartments.\n2 kitchens\n2 bathrooms\n5 bedrooms\n\n14.20 m frontage by 10.50 m depth\nThe property is classified as \"estrato 2\" (socioeconomic stratum 2).\nIt generates a monthly rental income of approximately 1,200,000.",
+    "departmentEn": "Tolima",
+    "cityEn": "Carmen de apicala",
+    "typeEn": "House",
+    "detailsEn": "Invest in a corner property featuring 2 completely independent apartments.\n2 kitchens\n2 bathrooms\n5 bedrooms\n\n14.20 m frontage by 10.50 m depth\nThe property is classified as \"estrato 2\" (socioeconomic stratum 2).\nIt generates a monthly rental income of approximately 1,200,000.",
+    "bedrooms": 5,
+    "bathrooms": 2,
+    "area": 150,
+    "areaHectares": 0.0
   }
 ]
