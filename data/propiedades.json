@@ -22,7 +22,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House",
     "detailsEn": "Approximate lot dimensions: 17.5 m front, 12 m side, and 10 m rear; irregular area. Three bedrooms. The basement studio (6 x 7 m) includes a bedroom, bathroom, kitchen, and patio; it can be rented for COP $380,000. Underground 3,000-liter water tank. The property has a patio and an irregular 3-meter slab area. Connected to water, electricity, and natural gas.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000011"
   },
   {
@@ -47,7 +47,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "6 x 12 m lot with paved roads, sewer, electricity, water supply, and an individual public deed.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000012"
   },
   {
@@ -71,7 +71,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lot for sale in the Altos de Arenitas development. It has electricity, water, sewer service, and paved roads, as well as an individual public deed.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000013"
   },
   {
@@ -97,7 +97,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lot in Villa Hanna gated community, 10 minutes from town. The community facade is being completed before construction. Water, electricity, sewer service, and an individual public deed are included.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000014"
   },
   {
@@ -122,7 +122,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House and Lot",
     "detailsEn": "House lot with a public deed, 10 minutes from the town square. Water, sewer service, and electricity are available. The walls are built and the floor is concrete.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000015"
   },
   {
@@ -154,7 +154,7 @@
     "cityEn": "Bogotá",
     "typeEn": "Apartment",
     "detailsEn": "Includes a fitted kitchen, three bedrooms, and one bathroom.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000016"
   },
   {
@@ -179,7 +179,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Distressed sale of an urban lot near the Brío gas station in El Carmen de Apicalá. It has water supply, sewer service, electricity, and an individual public deed.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000017"
   },
   {
@@ -222,7 +222,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lots 35 and 36 are for sale separately in the Caracolí development in El Carmen de Apicalá. Each lot measures 732 m². The development has a swimming pool and shared social areas.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000018"
   },
   {
@@ -248,7 +248,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House",
     "detailsEn": "House for sale in Pueblito Español, El Carmen de Apicalá, Tolima. It has 105 m² of built area (6 x 17.5 m), water, electricity, natural gas, three bedrooms, two bathrooms, a fitted kitchen, living and dining rooms, laundry patio, garage, and a covered slab area. Excellent finishes and a strong structure. Centrally located in an area with strong appreciation potential. Documents are ready for transfer.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000019"
   },
   {
@@ -280,7 +280,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "House",
     "detailsEn": "House in Villa Nelly with a public deed, natural gas, water supply, sewer service, and paved roads. Access is via a pedestrian street. Single-story home. Socioeconomic stratum 2.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000020"
   },
   {
@@ -308,7 +308,7 @@
     "cityEn": "El Carmen de Apicalá",
     "typeEn": "Lot",
     "detailsEn": "Lot for sale in the La Colina development. It has water supply, electricity, sewer service, and paved roads. Free construction.",
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000021"
   },
   {
@@ -345,7 +345,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 0,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000022"
   },
   {
@@ -410,7 +410,7 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 79,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000023"
   },
   {
@@ -444,7 +444,7 @@
     "bedrooms": 2,
     "bathrooms": 2,
     "area": 980,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000024"
   },
   {
@@ -492,7 +492,7 @@
     "bedrooms": 4,
     "bathrooms": 5,
     "area": 1800,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000025"
   },
   {
@@ -520,7 +520,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 600,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000026"
   },
   {
@@ -558,7 +558,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 0,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000027"
   },
   {
@@ -583,7 +583,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 200,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000028"
   },
   {
@@ -613,7 +613,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000029"
   },
   {
@@ -643,7 +643,7 @@
     "bedrooms": 2,
     "bathrooms": 1,
     "area": 65,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000030"
   },
   {
@@ -683,7 +683,7 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 120,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000031"
   },
   {
@@ -720,7 +720,7 @@
     "bedrooms": 6,
     "bathrooms": 3,
     "area": 130,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000032"
   },
   {
@@ -745,7 +745,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000033"
   },
   {
@@ -770,7 +770,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 100,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000034"
   },
   {
@@ -807,7 +807,7 @@
     "bedrooms": 4,
     "bathrooms": 2,
     "area": 57,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000035"
   },
   {
@@ -840,7 +840,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000036"
   },
   {
@@ -871,7 +871,7 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 72,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000037"
   },
   {
@@ -906,7 +906,7 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 0,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000038"
   },
   {
@@ -960,7 +960,7 @@
     "bedrooms": 3,
     "bathrooms": 2,
     "area": 600,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000039"
   },
   {
@@ -987,7 +987,35 @@
     "bedrooms": 0,
     "bathrooms": 0,
     "area": 60,
-    "areaHectares": 0,
+    "areaHectares": 0.0,
     "referenceCode": "000040"
+  },
+  {
+    "id": "lote-comercial-sobre-dinastia-del-sol",
+    "images": [
+      "Images/propiedades/lote-comercial-sobre-dinastia-del-sol/95aec876358143f9a8292acecdcb9135.jpg",
+      "Images/propiedades/lote-comercial-sobre-dinastia-del-sol/1aafadd3a3c34556bda59561e97ff477.jpg",
+      "Images/propiedades/lote-comercial-sobre-dinastia-del-sol/cbafe94b42f0465bb8d71ec615601f9f.jpg",
+      "Images/propiedades/lote-comercial-sobre-dinastia-del-sol/59304e16d3394d3ebf82bd2c05e0c888.jpg",
+      "Images/propiedades/lote-comercial-sobre-dinastia-del-sol/397bc662467a4041b5fe8e0228445155.jpg"
+    ],
+    "referenceCode": "000041",
+    "title": "Lote comercial sobre Dinastia del sol",
+    "department": "Tolima",
+    "city": "Carmen de apicala",
+    "type": "Lote",
+    "price": 120000000,
+    "summary": "Se vende lote comercial con ubicación estratégica para proyectos de inversion. \nTiendas de conveniencia\nsupermarkets\ncomercios \noficinas \nlocales",
+    "details": "Se vende lote comercial con ubicación estratégica para proyectos de inversion.  cuenta con punto de agua, alcantarillado y punto de luz; cuenta con parqueadero público en el frente para 7 vehículos. Impuestos al día\nescritura publica individual.\nTiendas de conveniencia\nsupermarkets\ncomercios \noficinas \nlocales",
+    "titleEn": "Commercial lot on Dinastia del Sol",
+    "summaryEn": "Commercial lot for sale in a strategic location, ideal for investment projects:\nConvenience stores\nSupermarkets\nRetail spaces\nOffices\nCommercial premises",
+    "departmentEn": "Tolima",
+    "cityEn": "Carmen de apicala",
+    "typeEn": "Lots",
+    "detailsEn": "Commercial lot for sale, strategically located for investment projects. It is equipped with water, sewage, and electricity connections, and features a public parking area in front with space for 7 vehicles. Taxes are fully paid.\nIndividual public deed.\nSuitable for:\nConvenience stores\nSupermarkets\nRetail businesses\nOffices\nCommercial premises",
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "area": 300,
+    "areaHectares": 0.0
   }
 ]
