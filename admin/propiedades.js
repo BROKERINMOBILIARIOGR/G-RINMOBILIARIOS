@@ -216,6 +216,7 @@
     form.elements.area.value = (property && property.area) || 0;
     form.elements.areaHectares.value = (property && property.areaHectares) || 0;
     form.elements.details.value = (property && property.details) || "";
+    form.elements.videoUrl.value = (property && property.videoUrl) || "";
     form.elements.detailsEn.value = property?.detailsEn || translated.details || "";
     currentImages = [...((property && property.images) || [])];
     renderImages();
@@ -270,6 +271,7 @@
         area: form.elements.area.value,
         areaHectares: form.elements.areaHectares.value,
         details: form.elements.details.value,
+        videoUrl: form.elements.videoUrl.value.trim(),
         detailsEn: form.elements.detailsEn.value,
         removeImages: ((original && original.images) || []).filter((src) => !currentImages.includes(src)),
         imageOrder: currentImages,

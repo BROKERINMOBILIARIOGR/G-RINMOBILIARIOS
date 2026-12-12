@@ -842,6 +842,12 @@ class Handler(BaseHTTPRequestHandler):
         property_type = str(body.get("type", "")).strip()[:60]
         summary = str(body.get("summary", "")).strip()[:500]
         details = str(body.get("details", "")).strip()[:6000]
+        video_url = str(body.get("videoUrl", "")).strip()[:2048]
+        if video_url:
+            parsed_video_url = urllib.parse.urlsplit(video_url)
+            allowed_hosts = {"youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"}
+            if parsed_video_url.scheme not in ("http", "https") or (parsed_video_url.hostname or "").lower() not in allowed_hosts:
+                raise ValueError("Pega un enlace válido de YouTube o youtu.be.")
         title_en = str(body.get("titleEn", "")).strip()[:120]
         summary_en = str(body.get("summaryEn", "")).strip()[:500]
         department_en = str(body.get("departmentEn", "")).strip()[:80]
@@ -919,6 +925,7 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("Habitaciones, baños, área en m² y hectáreas deben tener valores numéricos válidos.") from error
         item.update({"id": identifier, "title": title, "department": department, "city": city,
                      "type": property_type, "price": price, "summary": summary, "details": details,
+                     "videoUrl": video_url,
                      "titleEn": title_en, "summaryEn": summary_en, "departmentEn": department_en,
                      "cityEn": city_en, "typeEn": type_en, "detailsEn": details_en,
                      "bedrooms": bedrooms, "bathrooms": bathrooms, "area": area,

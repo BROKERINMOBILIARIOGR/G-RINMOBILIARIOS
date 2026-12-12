@@ -6,6 +6,21 @@
   let property = null;
   let translations = {};
 
+  function youtubeVideoId(value) {
+    let parsed;
+    try { parsed = new URL(String(value || "").trim()); } catch { return ""; }
+    const host = parsed.hostname.toLowerCase();
+    if (!["youtube.com", "www.youtube.com", "m.youtube.com", "youtube-nocookie.com", "www.youtube-nocookie.com", "youtu.be"].includes(host)) return "";
+    let candidate = "";
+    if (host === "youtu.be") candidate = parsed.pathname.split("/").filter(Boolean)[0] || "";
+    else if (parsed.pathname === "/watch") candidate = parsed.searchParams.get("v") || "";
+    else {
+      const match = parsed.pathname.match(new RegExp("^/(?:embed|shorts|live)/([^/]+)"));
+      candidate = match ? match[1] : "";
+    }
+    return /^[A-Za-z0-9_-]{11}$/.test(candidate) ? candidate : "";
+  }
+
   function render() {
     if (!property) return;
     const visible = window.localizeListing(property, "properties", translations);
@@ -17,6 +32,27 @@
     document.getElementById("detalle-precio").textContent = money(property.price);
     document.getElementById("detalle-resumen").textContent = visible.summary || "";
     document.getElementById("detalle-descripcion").textContent = visible.details || "";
+    const videoSection = document.getElementById("video-propiedad");
+    const videoFrame = document.getElementById("video-propiedad-marco");
+    const videoId = youtubeVideoId(property.videoUrl);
+    if (videoId) {
+      let iframe = videoFrame.querySelector("iframe");
+      if (!iframe || iframe.dataset.videoId !== videoId) {
+        iframe = document.createElement("iframe");
+        iframe.dataset.videoId = videoId;
+        iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}`;
+        iframe.loading = "lazy";
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.allowFullscreen = true;
+        videoFrame.replaceChildren(iframe);
+      }
+      iframe.title = `${window.siteLanguage() === "en" ? "Video for" : "Video de"} ${visible.title || window.siteText("Propiedad")}`;
+      videoSection.hidden = false;
+    } else {
+      videoFrame.replaceChildren();
+      videoSection.hidden = true;
+    }
     const gallery = document.getElementById("detalle-galeria");
     gallery.replaceChildren();
     const paths = property.images && property.images.length ? property.images : ["logo.jpeg"];
