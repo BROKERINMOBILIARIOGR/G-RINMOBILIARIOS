@@ -164,9 +164,10 @@ def social_share_page_path(collection: str, identifier: str) -> str:
 
 def social_share_pages(items: list[dict], collection: str) -> dict[str, bytes]:
     read_dotenv()
-    site_url = os.environ.get(
-        "PUBLIC_SITE_URL", "https://brokerinmobiliario.com.co/"
-    ).rstrip("/") + "/"
+    site_url = os.environ.get("PUBLIC_SITE_URL", "").strip()
+    if not site_url or "brokerinmobiliariogr.github.io" in site_url.lower():
+        site_url = "https://brokerinmobiliario.com.co/"
+    site_url = site_url.rstrip("/") + "/"
     detail_file = "proyecto.html" if collection == "proyectos" else "propiedad.html"
     pages = {}
     for item in items:
