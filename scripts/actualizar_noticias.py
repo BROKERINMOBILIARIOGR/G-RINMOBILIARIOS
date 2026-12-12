@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 OUTPUT = Path("data/noticias.json")
 SHARE_DIR = Path("compartir/noticias")
-SITE_URL = "https://brokerinmobiliariogr.github.io/G-RINMOBILIARIOS/"
+SITE_URL = "https://brokerinmobiliario.com.co/"
 BASE = "https://news.google.com/rss/search?"
 QUERIES = [
     "vivienda Colombia",
