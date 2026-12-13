@@ -1071,6 +1071,7 @@
     "bedrooms": 5,
     "bathrooms": 2,
     "area": 150,
-    "areaHectares": 0.0
+    "areaHectares": 0.0,
+    "videoUrl": "https://www.youtube.com/watch?v=K5sSoWoFqWo"
   }
 ]
