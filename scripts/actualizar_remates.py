@@ -50,18 +50,23 @@ def scrape_dian():
         numbers = list(dict.fromkeys(re.findall(r"Número\s+de\s+Remate:\s*(?:<[^>]+>\s*)*(\d{10,})", page, re.I)))
     if not numbers:
         raise RuntimeError("La página pública de remates DIAN no devolvió números de remate")
+    department_headers = list(re.finditer(r"Departamento\s*:\s*([^<]+)", page, re.I))
     image_by_number = {}
+    department_by_number = {}
     for number in numbers:
+        number_position = page.find(number)
         match = re.search(r"(?:src|href)=[\"']([^\"']*remate-" + re.escape(number) + r"\.(?:jpg|png|pdf)[^\"']*)", page, re.I)
         image_by_number[number] = absolute(DIAN_LIST, match.group(1)) if match else ""
+        preceding = [header for header in department_headers if header.start() < number_position]
+        department_by_number[number] = text_of(preceding[-1].group(1)) if preceding else ""
     return [{
         "id": "dian-" + n, "entidad": "DIAN", "tipo": "Remate DIAN",
         "numero": n, "radicado": "", "titulo": "Remate DIAN " + n,
-        "resumen": "Consulta el aviso oficial para conocer el bien, ubicación, avalúo, fecha y condiciones del remate.",
-        "departamento": "", "municipio": "", "fechaPublicacion": "", "fechaRemate": "",
+        "resumen": "Aviso individual publicado por la DIAN. Abre la ficha gráfica para ver los datos del bien y las condiciones; el número no se busca en el sistema de postulaciones.",
+        "departamento": department_by_number[n], "municipio": "", "fechaPublicacion": "", "fechaRemate": "",
         "despacho": "Dirección de Impuestos y Aduanas Nacionales (DIAN)",
-        "fuente": DIAN_LIST, "detalle": DIAN_PORTAL,
-        "documentos": ([{"nombre": "Aviso e información oficial del remate", "url": image_by_number[n]}] if image_by_number[n] else []),
+        "fuente": DIAN_LIST, "detalle": image_by_number[n] or DIAN_LIST,
+        "documentos": ([{"nombre": "Abrir aviso individual DIAN · Remate " + n, "url": image_by_number[n]}] if image_by_number[n] else []),
         "vigencia": "Consultar en DIAN"
     } for n in numbers]
 
