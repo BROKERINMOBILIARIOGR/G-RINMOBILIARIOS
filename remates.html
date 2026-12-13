@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulta remates publicados por la DIAN y la Rama Judicial de Colombia. Busca por número de remate, radicado, municipio y despacho; abre avisos y anexos oficiales.">
+  <link rel="canonical" href="https://brokerinmobiliario.com.co/remates.html">
+  <title>Remates judiciales y DIAN | Broker Inmobiliario G&amp;R</title>
+  <link rel="stylesheet" href="css/base.css?v=4">
+  <link rel="stylesheet" href="css/remates.css?v=1">
+</head>
+<body>
+  <header class="hero remates-hero">
+    <video autoplay muted loop playsinline class="video-fondo"><source src="video/videoplayback.mp4#t=5" type="video/mp4"></video>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <div class="logo-titulo"><img src="logo-gr.svg" class="logo" alt="Logo Broker Inmobiliario G&amp;R"><h1>Remates oficiales en Colombia</h1></div>
+      <p>Consulta avisos de la DIAN y de la Rama Judicial, con sus números de expediente y documentos originales.</p>
+      <nav class="menu-hero" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="propiedades.html">Propiedades</a>
+        <a href="vende.html">Vende</a><a href="noticias.html">Actualidad</a><a href="remates.html" aria-current="page">Remates</a>
+        <a href="contacto.html">Contacto</a><a href="index.html#descargar-broker">Descargar app</a>
+      </nav>
+    </div>
+  </header>
+  <main class="remates-main">
+    <section class="remates-intro">
+      <div class="remates-label">DIAN · RAMA JUDICIAL</div>
+      <h2>Encuentra un remate y verifica el expediente</h2>
+      <p>Los procesos son distintos, por eso cada aviso identifica quién lo publica. Busca por número de remate DIAN, radicado, juzgado, departamento o municipio.</p>
+      <label class="busqueda-remates"><span>Buscar un remate</span><input id="buscar-remate" type="search" placeholder="Ej. número de remate, radicado, matrícula, ciudad…" autocomplete="off"></label>
+      <div class="filtros-remates" role="group" aria-label="Filtrar por entidad">
+        <button type="button" class="filtro-remate activo" data-entidad="Todas" aria-pressed="true">Todas las entidades</button>
+        <button type="button" class="filtro-remate" data-entidad="DIAN" aria-pressed="false">DIAN</button>
+        <button type="button" class="filtro-remate" data-entidad="Rama Judicial" aria-pressed="false">Rama Judicial</button>
+      </div>
+      <p id="estado-remates" class="estado-remates" role="status">Cargando publicaciones oficiales…</p>
+      <div id="lista-remates" class="lista-remates" aria-live="polite"></div>
+      <p id="sin-resultados-remates" class="sin-resultados" hidden>No encontramos avisos con esa búsqueda.</p>
+    </section>
+    <section class="remates-nota">
+      <h2>Consulta siempre la publicación original</h2>
+      <p>Este sitio organiza enlaces de consulta y no es una plataforma de subastas ni representa a la DIAN o a la Rama Judicial. La fecha, vigencia, requisitos, avalúo, expediente y anexos deben confirmarse en la entidad que publica cada proceso. Los documentos permanecen en sus sitios oficiales.</p>
+      <p>La Rama Judicial conserva un archivo muy amplio. Este índice muestra hasta 50 publicaciones procesales recientes (ventana de 30 días), además de los avisos que aparecen en el listado institucional enlazado abajo. No es un espejo completo del archivo judicial; usa el portal oficial para buscar otros radicados o publicaciones antiguas. La plataforma DIAN requiere consultar cada convocatoria en su sistema de remates.</p>
+      <div class="fuentes-remates"><a href="https://www.dian.gov.co/Transaccional/Remate-virtual-de-bienes/Paginas/Remates-disponibles.aspx" target="_blank" rel="noopener">Listado de remates DIAN</a><a href="https://rematesvirtuales.dian.gov.co/sistema-virtualizacion-remates/" target="_blank" rel="noopener">Plataforma de remates DIAN</a><a href="https://www.ramajudicial.gov.co/web/unidad-de-asistencia-legal/remates" target="_blank" rel="noopener">Avisos de remate de la Rama Judicial</a><a href="https://publicacionesprocesales.ramajudicial.gov.co/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&amp;p_p_lifecycle=0&amp;p_p_state=normal&amp;p_p_mode=view&amp;_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_idStructure=6098997&amp;_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_action=filterStructures&amp;_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_verTotales=true&amp;_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_cur=1" target="_blank" rel="noopener">Publicaciones Procesales · Remates</a></div>
+    </section>
+  </main>
+  <footer>© Broker Inmobiliario G&amp;R · <a href="contacto.html">Contacto</a></footer>
+  <script src="js/remates.js?v=1" defer></script>
+</body>
+</html>
