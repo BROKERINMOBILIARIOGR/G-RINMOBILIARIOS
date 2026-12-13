@@ -62,11 +62,11 @@ def scrape_dian():
     return [{
         "id": "dian-" + n, "entidad": "DIAN", "tipo": "Remate DIAN",
         "numero": n, "radicado": "", "titulo": "Remate DIAN " + n,
-        "resumen": "Aviso individual publicado por la DIAN. Abre la ficha gráfica para ver los datos del bien y las condiciones; el número no se busca en el sistema de postulaciones.",
+        "resumen": "Número publicado en el listado oficial DIAN. La imagen enlazada es solo una fotografía del bien y no contiene todos sus datos. Este número puede no aparecer en el buscador de la plataforma de participación.",
         "departamento": department_by_number[n], "municipio": "", "fechaPublicacion": "", "fechaRemate": "",
         "despacho": "Dirección de Impuestos y Aduanas Nacionales (DIAN)",
-        "fuente": DIAN_LIST, "detalle": image_by_number[n] or DIAN_LIST,
-        "documentos": ([{"nombre": "Abrir aviso individual DIAN · Remate " + n, "url": image_by_number[n]}] if image_by_number[n] else []),
+        "fuente": DIAN_LIST, "detalle": DIAN_LIST,
+        "documentos": ([{"nombre": "Fotografía del bien (no es el aviso completo)", "url": image_by_number[n]}] if image_by_number[n] else []),
         "vigencia": "Consultar en DIAN"
     } for n in numbers]
 
