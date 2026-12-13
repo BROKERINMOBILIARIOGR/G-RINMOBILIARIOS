@@ -8,6 +8,7 @@
   const norm = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const esc = value => String(value || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeUrl = value => { try { const u = new URL(value, location.href); return ['https:','http:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } };
+  const dianPublicationUrl = number => `https://www.dian.gov.co/Transaccional/Remate-virtual-de-bienes/Paginas/Remates-disponibles.aspx#:~:text=${encodeURIComponent(number || '')}`;
   function render() {
     const needle = norm(search.value.trim());
     const results = records.filter(r => (entity === 'Todas' || r.entidad === entity) &&
@@ -22,7 +23,7 @@
       const detail = safeUrl(r.detalle || r.fuente);
       if (!r.fechaRemate && !dian && r.vigencia) meta.push(`Estado: ${esc(r.vigencia)}`);
       const actions = dian
-        ? `<a class="remate-link primary" href="${esc((safeUrl(r.fuente) || 'https://www.dian.gov.co/Transaccional/Remate-virtual-de-bienes/Paginas/Remates-disponibles.aspx') + '#:~:text=' + encodeURIComponent(r.numero || ''))}" target="_blank" rel="noopener">Ver aviso DIAN · ${esc(r.numero)}</a>${image && safeUrl(image.url) ? `<a class="remate-link" href="${esc(safeUrl(image.url))}" target="_blank" rel="noopener">Ver fotografía del bien</a>` : ''}<a class="remate-link" href="https://rematesvirtuales.dian.gov.co/sistema-virtualizacion-remates/home" target="_blank" rel="noopener">Abrir plataforma DIAN</a>`
+        ? `<a class="remate-link primary" href="${esc(dianPublicationUrl(r.numero))}" target="_blank" rel="noopener">Ver publicación DIAN · ${esc(r.numero)}</a>${image && safeUrl(image.url) ? `<a class="remate-link" href="${esc(safeUrl(image.url))}" target="_blank" rel="noopener">Ver fotografía del bien</a>` : ''}<a class="remate-link" href="https://rematesvirtuales.dian.gov.co/sistema-virtualizacion-remates/home" target="_blank" rel="noopener">Abrir plataforma DIAN</a>`
         : `${docs}<a class="remate-link primary" href="${esc(detail || r.fuente)}" target="_blank" rel="noopener">Ver publicación oficial</a>`;
       const dianNote = dian ? `<p class="remate-nota-dian">El listado público de DIAN solo muestra esta referencia y la fotografía. La plataforma de participación no encontró este número al consultarlo; confirma los datos y la vigencia directamente con DIAN.</p>` : '';
       return `<article class="remate-card"><div class="remate-top"><span class="remate-badge ${dian?'dian':''}">${esc(r.entidad)}</span><span class="remates-fecha">${r.fechaPublicacion ? `Publicado: ${esc(r.fechaPublicacion)}` : esc(r.vigencia || '')}</span></div><h3>${esc(r.titulo)}</h3>${r.resumen ? `<p>${esc(r.resumen)}</p>` : ''}<div class="remate-meta">${meta.map(x=>`<div>${x}</div>`).join('')}</div>${dianNote}<div class="remate-docs">${actions}</div></article>`;

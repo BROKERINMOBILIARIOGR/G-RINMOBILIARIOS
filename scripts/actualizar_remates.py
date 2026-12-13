@@ -42,6 +42,11 @@ def absolute(base, href):
     return urllib.parse.urljoin(base, href) if href else ""
 
 
+def dian_publication_url(number):
+    """Enlaza el número exacto dentro del listado oficial DIAN."""
+    return DIAN_LIST + "#:~:text=" + urllib.parse.quote(str(number), safe="")
+
+
 def scrape_dian():
     page = get(DIAN_LIST)
     numbers = list(dict.fromkeys(re.findall(r"Número\s+de\s+Remate:\s*</?[^>]*>?\s*(\d{10,})", page, re.I)))
@@ -65,7 +70,7 @@ def scrape_dian():
         "resumen": "Número publicado en el listado oficial DIAN. La imagen enlazada es solo una fotografía del bien y no contiene todos sus datos. Este número puede no aparecer en el buscador de la plataforma de participación.",
         "departamento": department_by_number[n], "municipio": "", "fechaPublicacion": "", "fechaRemate": "",
         "despacho": "Dirección de Impuestos y Aduanas Nacionales (DIAN)",
-        "fuente": DIAN_LIST, "detalle": DIAN_LIST,
+        "fuente": dian_publication_url(n), "detalle": dian_publication_url(n),
         "documentos": ([{"nombre": "Fotografía del bien (no es el aviso completo)", "url": image_by_number[n]}] if image_by_number[n] else []),
         "vigencia": "Consultar en DIAN"
     } for n in numbers]
@@ -88,9 +93,10 @@ def scrape_procesales():
         PORTLET + "verTotales": "true", PORTLET + "delta": "50", PORTLET + "cur": "1"
     }
     items, seen = [], set()
-    # Limitamos cada actualización a la página más reciente (50 avisos). El portal
-    # contiene un archivo histórico extenso y su paginación responde con lentitud.
-    for page_number in range(1, 2):
+    # Recorremos todas las páginas de la ventana de 30 días. Así el índice no
+    # omite avisos recientes cuando el portal publica más de 50 en ese período.
+    page_number = 1
+    while True:
         params[PORTLET + "cur"] = str(page_number)
         page = ""
         for attempt in range(3):
@@ -153,6 +159,7 @@ def scrape_procesales():
         if new_count == 0 or len(cards) < 50:
             break
         time.sleep(1)
+        page_number += 1
     if not items:
         raise RuntimeError("Publicaciones Procesales no devolvió avisos recientes")
     return items
@@ -197,7 +204,7 @@ def main():
     data = {"actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "fuentes": {"dian": DIAN_LIST, "dianPortal": DIAN_PORTAL, "rama": RAMA,
                         "publicacionesProcesales": PROCESALES_BASE},
-            "nota": "Índice informativo de publicaciones oficiales. Para la Rama Judicial incluye hasta 50 avisos recientes publicados en los últimos 30 días, más los avisos disponibles en la página institucional. El portal oficial conserva publicaciones adicionales e históricas. Confirma vigencia, fecha, condiciones, radicado y anexos en la fuente de cada entidad.",
+            "nota": "Índice informativo de publicaciones oficiales. Para la Rama Judicial incluye las publicaciones procesales de los últimos 30 días, más los avisos disponibles en la página institucional. El portal oficial conserva publicaciones adicionales e históricas. Confirma vigencia, fecha, condiciones, radicado y anexos en la fuente de cada entidad.",
             "registros": list(all_items.values())}
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
