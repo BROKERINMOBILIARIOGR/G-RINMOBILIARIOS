@@ -31,6 +31,17 @@ def get(url):
     return raw.decode(charset, "replace")
 
 
+def get_with_retries(url, attempts=3):
+    """Reintenta fallos transitorios de los portales oficiales."""
+    for attempt in range(attempts):
+        try:
+            return get(url)
+        except Exception:
+            if attempt + 1 == attempts:
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
 def text_of(value):
     value = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", value)
     value = re.sub(r"(?s)<[^>]+>", " ", value)
@@ -48,7 +59,7 @@ def dian_publication_url(number):
 
 
 def scrape_dian():
-    page = get(DIAN_LIST)
+    page = get_with_retries(DIAN_LIST)
     numbers = list(dict.fromkeys(re.findall(r"Número\s+de\s+Remate:\s*</?[^>]*>?\s*(\d{10,})", page, re.I)))
     # SharePoint can split the label and number across tags; use a wider fallback.
     if not numbers:
@@ -166,7 +177,7 @@ def scrape_procesales():
 
 
 def scrape_rama_aviso():
-    page = get(RAMA)
+    page = get_with_retries(RAMA)
     rows = re.findall(r"<tr\b[^>]*>.*?</tr>", page, re.I | re.S)
     items = []
     for row in rows:
