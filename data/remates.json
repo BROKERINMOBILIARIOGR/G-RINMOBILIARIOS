@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T08:54:59+00:00",
+  "actualizado": "2026-12-16T05:14:38+00:00",
   "fuentes": {
     "dian": "https://www.dian.gov.co/Transaccional/Remate-virtual-de-bienes/Paginas/Remates-disponibles.aspx",
     "dianPortal": "https://rematesvirtuales.dian.gov.co/sistema-virtualizacion-remates/",
@@ -546,6 +546,196 @@
       "vigencia": "Verificar fecha en fuente oficial"
     },
     {
+      "id": "rama-188904131",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "AUDIENCIAS REMATES AÑO 2026",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "CUNDINAMARCA",
+      "municipio": "SOACHA",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "257544189004 - JUZGADO 004 DE PEQUEÑAS CAUSAS Y COMPETENCIA MÚLTIPLE DE SOACHA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=188904131&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+DE+PEQUE%C3%91AS+CAUSAS+Y+COMPETENCIA+M%C3%9ALTIPLE+DE+SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+PEQUE%C3%91AS+CAUSAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CUNDINAMARCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=188904131&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+DE+PEQUE%C3%91AS+CAUSAS+Y+COMPETENCIA+M%C3%9ALTIPLE+DE+SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+PEQUE%C3%91AS+CAUSAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CUNDINAMARCA",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292434713",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "15001333300520130010100",
+      "titulo": "AVISO REMATE EJECUTIVO 15001333300520130010100",
+      "resumen": "El JUZGADO QUINTO ADMINISTRATIVO DE TUNJA , se permite informar que dentro del proceso EJECUTIVO con radicado No. 15001-3333-005-2013-00101-00 promovido por el DEPARTAMENTO DE BOYACÁ identificado con NIT No. 891800498-1, en contra del señor MANUEL GUILLERMO QUINTANA identificado con cedula de ciudadanía No.19465236, mediante providencia de fecha 10 de septiembre de dos mil veintiséis (2026) fijó para el 27 DE ENERO DE 2027 A LAS 09:00 A.M como fecha y hora para llevar a cabo diligencia de remate de que trata el artículo 452 del C.G.P., del bien inmueble distinguido con la matrícula inmobiliaria número 50C-674032 , de propiedad del demandado MANUEL GUILLERMO QUINTANA , el cual fue objeto de embargo, secuestro y avalúo dentro del presente asunto SEÑOR OFERENTE, POR MEDIO DE ESTE ENLACE PUEDE UNIRSE A LA DILIGENCIA DE REMATE",
+      "departamento": "BOYACÁ",
+      "municipio": "TUNJA",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "150013333005 - JUZGADO 005 ADMINISTRATIVO DE TUNJA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292434713&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=SIN+SECCI%C3%93N+-+ORAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+005+ADMINISTRATIVO+DE+TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+ADMINISTRATIVO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292434713&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=SIN+SECCI%C3%93N+-+ORAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+005+ADMINISTRATIVO+DE+TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+ADMINISTRATIVO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292388942",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2018-00211",
+      "titulo": "Aviso Remante Ejecutivo con Garantía Real de Mínima Cuantía Rad. 810654089001-2018-00211-00",
+      "resumen": "Aviso Remante Ejecutivo con Garantía Real de Mínima Cuantía Rad. 810654089001-2018-00211-00",
+      "departamento": "ARAUCA",
+      "municipio": "ARAUQUITA",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "810654089001 - JUZGADO 001 PROMISCUO MUNICIPAL DE ARAUQUITA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292388942&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ARAUCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292388942&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ARAUCA",
+      "documentos": [
+        {
+          "nombre": "Aviso Remante Ejecutivo con Garantía Real de Mínima Cuantía Rad. 810654089001-2018-00211-00",
+          "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/292373234/25AvisoRemateEjecutivoHipotecario.pdf/410571cf-5478-f6be-b203-4f33abd6fcf5?t=1797363151290"
+        }
+      ],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292374976",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2017-00037",
+      "titulo": "Aviso Remate Ejecutivo Hipotecario RAD. 810654089001-2017-00037-00",
+      "resumen": "REMATE: predio rural denominado “LA ESPERANZA”, ubicado en la Vereda los Pájaros, Municipio de Arauquita, Departamento de Arauca.",
+      "departamento": "ARAUCA",
+      "municipio": "ARAUQUITA",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "810654089001 - JUZGADO 001 PROMISCUO MUNICIPAL DE ARAUQUITA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292374976&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ARAUCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292374976&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+ARAUQUITA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ARAUCA",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292363586",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2019-00314",
+      "titulo": "01. AVISO REMATE RAD. 2019-00314",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "CÓRDOBA",
+      "municipio": "MONTERÍA",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "230014189002 - JUZGADO 002 DE PEQUEÑAS CAUSAS Y COMPETENCIA MÚLTIPLE DE MONTERÍA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=MONTER%C3%8DA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292363586&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+DE+PEQUE%C3%91AS+CAUSAS+Y+COMPETENCIA+M%C3%9ALTIPLE+DE+MONTER%C3%8DA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+PEQUE%C3%91AS+CAUSAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=C%C3%93RDOBA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=MONTER%C3%8DA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292363586&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+DE+PEQUE%C3%91AS+CAUSAS+Y+COMPETENCIA+M%C3%9ALTIPLE+DE+MONTER%C3%8DA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+PEQUE%C3%91AS+CAUSAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=C%C3%93RDOBA",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292322465",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "REMATE 15 DICIEMBRE 2026",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "VALLE DEL CAUCA",
+      "municipio": "TULUÁ",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "768344003004 - JUZGADO 004 CIVIL MUNICIPAL DE TULUÁ",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=TULU%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292322465&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+CIVIL+MUNICIPAL+DE+TULU%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=VALLE+DEL+CAUCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=TULU%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292322465&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+CIVIL+MUNICIPAL+DE+TULU%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=VALLE+DEL+CAUCA",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292313828",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "Remate",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "NARIÑO",
+      "municipio": "PASTO",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "520014003005 - JUZGADO 005 CIVIL MUNICIPAL DE PASTO",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=PASTO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292313828&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+005+CIVIL+MUNICIPAL+DE+PASTO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=NARI%C3%91O",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=PASTO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292313828&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+005+CIVIL+MUNICIPAL+DE+PASTO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=NARI%C3%91O",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292298626",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "REMATE/08",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "META",
+      "municipio": "VILLAVICENCIO",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "500014003008 - JUZGADO 008 CIVIL MUNICIPAL DE VILLAVICENCIO",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292298626&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+008+CIVIL+MUNICIPAL+DE+VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292298626&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+008+CIVIL+MUNICIPAL+DE+VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292270349",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2022-00573",
+      "titulo": "AVISO REMATE PROCESO RAD. No 2022-00573-00",
+      "resumen": "AVISO REMATE PROCESO RAD. No 2022-00573-00",
+      "departamento": "ARAUCA",
+      "municipio": "ARAUCA",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "810014003001 - JUZGADO 001 CIVIL MUNICIPAL DE ARAUCA - ARAUCA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ARAUCA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292270349&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+ARAUCA+-+ARAUCA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ARAUCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ARAUCA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292270349&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+ARAUCA+-+ARAUCA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ARAUCA",
+      "documentos": [
+        {
+          "nombre": "AVISO REMATE PROCESO RAD. No 2022-00573-00",
+          "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/292267852/180.-+AVISO+NUEVO+DE+REMATE+BIEN+INMUEBLE+EJECUTIVO+GARANTIA+REAL+BANCO+AGRARIO+VS+CARLOS+ARMANDO+RODIL+RAMOS++2022-00573.pdf/80a41dcb-3305-ea40-3d06-7354b19150e1?t=1797339896000"
+        }
+      ],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-292466070",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2025-00003",
+      "titulo": "AVISO REMATE RAD. 2025-00003-00",
+      "resumen": "AVISO DE REMATE JUZGADO SEGUNDO CIVIL DEL CIRCUITO DE SINCELEJO ccto02sinc@cendoj.ramajudicial.gov.co Cel. 3007107577 AVISA: Que dentro del proceso que se relaciona a continuación, se llevará a cabo la diligencia de remate sobre el bien embargado, secuestrado y avaluado: RADICADO: 700013103002-2025-00003-00 PROCESO: Divisorio DEMANDANTE: DAVID LEONARDO MONTES HERNANDEZ NIT/CEDULA: 92.527.961 DEMANDADO: LEONEL ANTONIO OVIEDO CHADID LUIS ALFONSO OVIEDO CHADID, NORMA ELISA OVIEDO CHADID, NURMY ELVIRA OVIEDO CHADID y YOLANDA LUCIA OVIEDO CHADID. FECHA DEL REMATE: 09 FEBRERO DE 2026 HORA: 09:00 A.M.",
+      "departamento": "SUCRE",
+      "municipio": "SINCELEJO",
+      "fechaPublicacion": "2026-12-15",
+      "fechaRemate": "",
+      "despacho": "700013103002 - JUZGADO 002 CIVIL DEL CIRCUITO DE SINCELEJO",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SINCELEJO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292466070&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+CIVIL+DEL+CIRCUITO+DE+SINCELEJO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=SUCRE",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SINCELEJO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=292466070&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+CIVIL+DEL+CIRCUITO+DE+SINCELEJO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=SUCRE",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
       "id": "rama-292159021",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -695,7 +885,7 @@
       "tipo": "Remate judicial",
       "numero": "",
       "radicado": "",
-      "titulo": "FEBRERO 2027 REMATES JUZGADO 08 CIVIL MUNICIPAL DE EJECUCION DE SENTENCIAS DE BOGOTA",
+      "titulo": "FEBRERO 2027 REMATES JUZGADO 03 CIVIL MUNICIPAL DE EJECUCION DE SENTENCIAS DE BOGOTA",
       "resumen": "REMATES FEBRERO 2027",
       "departamento": "BOGOTÁ",
       "municipio": "BOGOTÁ D.C.",
@@ -2310,24 +2500,6 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
-      "id": "rama-188904131",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "",
-      "titulo": "AUDIENCIAS REMATES AÑO 2026",
-      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
-      "departamento": "CUNDINAMARCA",
-      "municipio": "SOACHA",
-      "fechaPublicacion": "2026-12-09",
-      "fechaRemate": "",
-      "despacho": "257544189004 - JUZGADO 004 DE PEQUEÑAS CAUSAS Y COMPETENCIA MÚLTIPLE DE SOACHA",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=188904131&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+DE+PEQUE%C3%91AS+CAUSAS+Y+COMPETENCIA+M%C3%9ALTIPLE+DE+SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+PEQUE%C3%91AS+CAUSAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CUNDINAMARCA",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=188904131&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+DE+PEQUE%C3%91AS+CAUSAS+Y+COMPETENCIA+M%C3%9ALTIPLE+DE+SOACHA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+PEQUE%C3%91AS+CAUSAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CUNDINAMARCA",
-      "documentos": [],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
       "id": "rama-290814783",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -3704,24 +3876,6 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
-      "id": "rama-287686576",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "",
-      "titulo": "AVISO DILIGENCIA DE REMATE",
-      "resumen": "AVISO DE REMATE DE FECHA 09 DE DICIEMBRE DE 2026",
-      "departamento": "META",
-      "municipio": "VILLAVICENCIO",
-      "fechaPublicacion": "2026-12-02",
-      "fechaRemate": "",
-      "despacho": "500014003009 - JUZGADO 009 CIVIL MUNICIPAL DE VILLAVICENCIO",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287686576&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+009+CIVIL+MUNICIPAL+DE+VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287686576&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+009+CIVIL+MUNICIPAL+DE+VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
-      "documentos": [],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
       "id": "rama-187162765",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -3742,6 +3896,24 @@
           "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/8649160/1202-Remates.pdf/612d70e8-14bb-cb70-db77-ce3f2fc80ba7?t=1796217963677"
         }
       ],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-287686576",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "AVISO DILIGENCIA DE REMATE",
+      "resumen": "AVISO DE REMATE DE FECHA 09 DE DICIEMBRE DE 2026",
+      "departamento": "META",
+      "municipio": "VILLAVICENCIO",
+      "fechaPublicacion": "2026-12-02",
+      "fechaRemate": "",
+      "despacho": "500014003009 - JUZGADO 009 CIVIL MUNICIPAL DE VILLAVICENCIO",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287686576&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+009+CIVIL+MUNICIPAL+DE+VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287686576&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+009+CIVIL+MUNICIPAL+DE+VILLAVICENCIO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
+      "documentos": [],
       "vigencia": "Verificar en fuente oficial"
     },
     {
@@ -3799,6 +3971,24 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
+      "id": "rama-287728889",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "03 diciembre 2026",
+      "resumen": "REMATE",
+      "departamento": "VALLE DEL CAUCA",
+      "municipio": "SEVILLA",
+      "fechaPublicacion": "2026-12-01",
+      "fechaRemate": "",
+      "despacho": "767364003001 - JUZGADO 001 CIVIL MUNICIPAL DE SEVILLA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287728889&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=VALLE+DEL+CAUCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287728889&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=VALLE+DEL+CAUCA",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
       "id": "rama-287735768",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -3819,24 +4009,6 @@
           "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/287725246/069AutoReprogramaFechaAudiencia.pdf/3e2ed9ef-a576-158d-1814-e0990b85e77f?t=1796161797910"
         }
       ],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
-      "id": "rama-287728889",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "",
-      "titulo": "03 diciembre 2026",
-      "resumen": "REMATE",
-      "departamento": "VALLE DEL CAUCA",
-      "municipio": "SEVILLA",
-      "fechaPublicacion": "2026-12-01",
-      "fechaRemate": "",
-      "despacho": "767364003001 - JUZGADO 001 CIVIL MUNICIPAL DE SEVILLA",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287728889&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=VALLE+DEL+CAUCA",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=287728889&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+SEVILLA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=VALLE+DEL+CAUCA",
-      "documentos": [],
       "vigencia": "Verificar en fuente oficial"
     },
     {
@@ -4729,24 +4901,6 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
-      "id": "rama-286979918",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "11001400302220190039300",
-      "titulo": "Aviso Remate exp. 11001400302220190039300",
-      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
-      "departamento": "BOGOTÁ",
-      "municipio": "BOGOTÁ D.C.",
-      "fechaPublicacion": "2026-11-30",
-      "fechaRemate": "",
-      "despacho": "110014003022 - JUZGADO 022 CIVIL MUNICIPAL DE BOGOTÁ",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BOGOT%C3%81+D.C.&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=286979918&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+022+CIVIL+MUNICIPAL+DE+BOGOT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOGOT%C3%81",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BOGOT%C3%81+D.C.&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=286979918&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+022+CIVIL+MUNICIPAL+DE+BOGOT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOGOT%C3%81",
-      "documentos": [],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
       "id": "rama-286817747",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -4761,6 +4915,24 @@
       "despacho": "110013103049 - JUZGADO 049 CIVIL DEL CIRCUITO DE BOGOTÁ",
       "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BOGOT%C3%81+D.C.&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=286817747&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+049+CIVIL+DEL+CIRCUITO+DE+BOGOT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOGOT%C3%81",
       "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BOGOT%C3%81+D.C.&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=286817747&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+049+CIVIL+DEL+CIRCUITO+DE+BOGOT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOGOT%C3%81",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-286979918",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "11001400302220190039300",
+      "titulo": "Aviso Remate exp. 11001400302220190039300",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "BOGOTÁ",
+      "municipio": "BOGOTÁ D.C.",
+      "fechaPublicacion": "2026-11-30",
+      "fechaRemate": "",
+      "despacho": "110014003022 - JUZGADO 022 CIVIL MUNICIPAL DE BOGOTÁ",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BOGOT%C3%81+D.C.&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=286979918&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+022+CIVIL+MUNICIPAL+DE+BOGOT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOGOT%C3%81",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BOGOT%C3%81+D.C.&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=286979918&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+022+CIVIL+MUNICIPAL+DE+BOGOT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOGOT%C3%81",
       "documentos": [],
       "vigencia": "Verificar en fuente oficial"
     },
@@ -6582,24 +6754,6 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
-      "id": "rama-284668676",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "2024-445",
-      "titulo": "AVISOS REMATE 2024-445",
-      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
-      "departamento": "CAUCA",
-      "municipio": "PUERTO TEJADA",
-      "fechaPublicacion": "2026-11-23",
-      "fechaRemate": "",
-      "despacho": "195734003001 - JUZGADO 001 CIVIL MUNICIPAL DE PUERTO TEJADA",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284668676&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CAUCA",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284668676&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CAUCA",
-      "documentos": [],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
       "id": "rama-284670656",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -6614,6 +6768,24 @@
       "despacho": "500063103001 - JUZGADO 001 CIVIL DEL CIRCUITO DE ACACÍAS",
       "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ACACIAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284670656&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+DEL+CIRCUITO+DE+ACAC%C3%8DAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
       "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=ACACIAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284670656&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+DEL+CIRCUITO+DE+ACAC%C3%8DAS&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=META",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-284668676",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2024-445",
+      "titulo": "AVISOS REMATE 2024-445",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "CAUCA",
+      "municipio": "PUERTO TEJADA",
+      "fechaPublicacion": "2026-11-23",
+      "fechaRemate": "",
+      "despacho": "195734003001 - JUZGADO 001 CIVIL MUNICIPAL DE PUERTO TEJADA",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284668676&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CAUCA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284668676&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+MUNICIPAL+DE+PUERTO+TEJADA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CAUCA",
       "documentos": [],
       "vigencia": "Verificar en fuente oficial"
     },
@@ -6754,24 +6926,6 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
-      "id": "rama-284622046",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "",
-      "titulo": "Aviso Remates",
-      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
-      "departamento": "ANTIOQUIA",
-      "municipio": "BELLO",
-      "fechaPublicacion": "2026-11-23",
-      "fechaRemate": "",
-      "despacho": "050883103002 - JUZGADO 002 CIVIL DEL CIRCUITO DE BELLO",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284622046&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+CIVIL+DEL+CIRCUITO+DE+BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ANTIOQUIA",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284622046&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+CIVIL+DEL+CIRCUITO+DE+BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ANTIOQUIA",
-      "documentos": [],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
       "id": "rama-284620257",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -6786,6 +6940,24 @@
       "despacho": "251833103001 - JUZGADO 001 CIVIL DEL CIRCUITO DE CHOCONTÁ",
       "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=CHOCONT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284620257&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+DEL+CIRCUITO+DE+CHOCONT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CUNDINAMARCA",
       "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=CHOCONT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284620257&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+CIVIL+DEL+CIRCUITO+DE+CHOCONT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=CUNDINAMARCA",
+      "documentos": [],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
+      "id": "rama-284622046",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "",
+      "titulo": "Aviso Remates",
+      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
+      "departamento": "ANTIOQUIA",
+      "municipio": "BELLO",
+      "fechaPublicacion": "2026-11-23",
+      "fechaRemate": "",
+      "despacho": "050883103002 - JUZGADO 002 CIVIL DEL CIRCUITO DE BELLO",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284622046&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+CIVIL+DEL+CIRCUITO+DE+BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ANTIOQUIA",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=284622046&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=CIVIL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+002+CIVIL+DEL+CIRCUITO+DE+BELLO&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=ANTIOQUIA",
       "documentos": [],
       "vigencia": "Verificar en fuente oficial"
     },
@@ -7853,24 +8025,6 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
-      "id": "rama-283596162",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "",
-      "titulo": "Avisos de remate",
-      "resumen": "Aviso publicado en el portal de Publicaciones Procesales de la Rama Judicial.",
-      "departamento": "BOYACÁ",
-      "municipio": "TUNJA",
-      "fechaPublicacion": "2026-11-19",
-      "fechaRemate": "",
-      "despacho": "150013105004 - JUZGADO 004 LABORAL DEL CIRCUITO DE TUNJA",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=283596162&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=LABORAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+LABORAL+DEL+CIRCUITO+DE+TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=283596162&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=LABORAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+004+LABORAL+DEL+CIRCUITO+DE+TUNJA&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+DE+CIRCUITO+&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
-      "documentos": [],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
       "id": "rama-283591603",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -8806,6 +8960,29 @@
       "vigencia": "Verificar en fuente oficial"
     },
     {
+      "id": "rama-282426482",
+      "entidad": "Rama Judicial",
+      "tipo": "Remate judicial",
+      "numero": "",
+      "radicado": "2020-00017",
+      "titulo": "REMATE PROCESO DIVISORIO 2020-00017 (01/12/2026)",
+      "resumen": "AVISO DE REMATE . VER CONTENIDO",
+      "departamento": "BOYACÁ",
+      "municipio": "SOATÁ",
+      "fechaPublicacion": "2026-11-17",
+      "fechaRemate": "",
+      "despacho": "157534089001 - JUZGADO 001 PROMISCUO MUNICIPAL DE SOATÁ",
+      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=282426482&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
+      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=282426482&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
+      "documentos": [
+        {
+          "nombre": "VER CONTENIDO",
+          "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/282426134/2020-00017+Aviso+Remate+Divisorio.pdf/d8b70d6c-ebeb-32e9-9cf3-b682dd36551b?t=1794875647797"
+        }
+      ],
+      "vigencia": "Verificar en fuente oficial"
+    },
+    {
       "id": "rama-186842795",
       "entidad": "Rama Judicial",
       "tipo": "Remate judicial",
@@ -8828,29 +9005,6 @@
         {
           "nombre": "Protocolo Diligencias Remates Virtuales ECMC",
           "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/50115694/Anexo1ProtocoloDiligenciasRematesVirtualesECMC.pdf/60376960-b36d-87eb-2436-c7ab6b6c79db?t=1727792165013"
-        }
-      ],
-      "vigencia": "Verificar en fuente oficial"
-    },
-    {
-      "id": "rama-282426482",
-      "entidad": "Rama Judicial",
-      "tipo": "Remate judicial",
-      "numero": "",
-      "radicado": "2020-00017",
-      "titulo": "REMATE PROCESO DIVISORIO 2020-00017 (01/12/2026)",
-      "resumen": "AVISO DE REMATE . VER CONTENIDO",
-      "departamento": "BOYACÁ",
-      "municipio": "SOATÁ",
-      "fechaPublicacion": "2026-11-17",
-      "fechaRemate": "",
-      "despacho": "157534089001 - JUZGADO 001 PROMISCUO MUNICIPAL DE SOATÁ",
-      "fuente": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=282426482&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
-      "detalle": "https://publicacionesprocesales.ramajudicial.gov.co:443/web/publicaciones-procesales/inicio?p_p_id=co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomMuni=SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_jspPage=%2FMETA-INF%2Fresources%2Fdetail.jsp&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_articleId=282426482&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEspecialidad=PROMISCUO+%2F+COMPETENCIA+M%C3%9ALTIPLE&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDespacho=JUZGADO+001+PROMISCUO+MUNICIPAL+DE+SOAT%C3%81&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomEntidad=JUZGADO+MUNICIPAL&_co_com_avanti_efectosProcesales_PublicacionesEfectosProcesalesPortletV2_INSTANCE_BIyXQFHVaYaq_nomDepto=BOYAC%C3%81",
-      "documentos": [
-        {
-          "nombre": "VER CONTENIDO",
-          "url": "https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/282426134/2020-00017+Aviso+Remate+Divisorio.pdf/d8b70d6c-ebeb-32e9-9cf3-b682dd36551b?t=1794875647797"
         }
       ],
       "vigencia": "Verificar en fuente oficial"
