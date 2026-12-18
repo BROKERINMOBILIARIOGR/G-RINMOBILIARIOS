@@ -25,6 +25,11 @@
     if (!property) return;
     const visible = window.localizeListing(property, "properties", translations);
     document.title = `${visible.title} | ${window.siteLanguage() === "en" ? "Broker Real Estate G&R" : "Broker Inmobiliario G&R"}`;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) {
+      const location = [visible.city, visible.department].filter(Boolean).join(", ");
+      description.content = `${visible.title || "Propiedad en venta"}${location ? ` en ${location}` : ""}. ${visible.summary || "Consulta precio, fotos y detalles con Broker Inmobiliario G&R."}`.slice(0, 300);
+    }
     document.getElementById("detalle-titulo").textContent = visible.title || window.siteText("Propiedad en venta");
     document.getElementById("detalle-codigo").textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código de referencia"}: ${property.referenceCode || ""}`;
     document.getElementById("detalle-ubicacion").textContent = [visible.city, visible.department].filter(Boolean).join(", ");

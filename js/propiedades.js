@@ -4,6 +4,7 @@
   let properties = [];
 
   const normalize = (value) => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/_/g, " ").toLowerCase().trim();
+  const requestedType = normalize(new URLSearchParams(window.location.search).get("tipo"));
   const money = (value) => new Intl.NumberFormat(window.siteLanguage() === "en" ? "en-US" : "es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(Number(value) || 0);
   let translations = {};
 
@@ -65,10 +66,19 @@
     const city = normalize(document.getElementById("ciudad").value);
     const type = normalize(document.getElementById("tipo").value);
     const maxPrice = Number(document.getElementById("precioMax").value) || 0;
+    const matchesType = (property) => {
+      const propertyType = normalize(property.type);
+      const searchable = normalize(`${property.title || ""} ${property.summary || ""} ${property.details || ""}`);
+      if (!type) return true;
+      if (type === "casa") return propertyType === "casa" || propertyType === "casa lote";
+      if (type === "quinta") return /quinta|chalet|cabana|vacacional|campestre|casa de descanso/.test(searchable);
+      if (type === "lote") return propertyType === "lote" || propertyType === "casa lote";
+      return propertyType.includes(type);
+    };
     const filtered = properties.filter((property) =>
       (!department || normalize(property.department).includes(department)) &&
       (!city || normalize(property.city).includes(city)) &&
-      (!type || normalize(property.type).includes(type)) &&
+      matchesType(property) &&
       (!maxPrice || Number(property.price) <= maxPrice)
     );
     render(filtered);
@@ -88,10 +98,14 @@
     .then(([data, loadedTranslations]) => {
       properties = shuffle(Array.isArray(data) ? data : []);
       translations = loadedTranslations;
-      render(properties);
+      window.filtrarPropiedades();
     })
     .catch(() => { status.textContent = window.siteLanguage() === "en" ? "The property catalog could not be loaded. Please refresh the page." : "No se pudo cargar el catálogo de propiedades. Intenta actualizar la página."; status.classList.add("error"); });
 
   document.addEventListener("site-language-change", () => window.filtrarPropiedades());
+
+  const typeSelect = document.getElementById("tipo");
+  const requestedOption = Array.from(typeSelect.options).find((option) => normalize(option.value) === requestedType);
+  if (requestedOption) typeSelect.value = requestedOption.value;
 })();
 

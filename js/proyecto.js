@@ -9,6 +9,8 @@
     if (!project) return;
     const visible = window.localizeListing(project, "projects", translations);
     document.title = `${visible.title} | ${window.siteLanguage() === "en" ? "Broker Real Estate G&R" : "Broker Inmobiliario G&R"}`;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.content = `${visible.title || "Proyecto inmobiliario"}${visible.location ? ` en ${visible.location}` : ""}. ${visible.summary || "Conoce ubicación, características y precios con Broker Inmobiliario G&R."}`.slice(0, 300);
     document.getElementById("detalle-titulo").textContent = visible.title || window.siteText("Proyecto inmobiliario");
     document.getElementById("detalle-codigo").textContent = `${window.siteLanguage() === "en" ? "Reference" : "Código de referencia"}: ${project.referenceCode || ""}`;
     document.getElementById("detalle-ubicacion").textContent = visible.location || "";
