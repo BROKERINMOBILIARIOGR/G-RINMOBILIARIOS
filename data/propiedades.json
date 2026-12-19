@@ -1112,5 +1112,34 @@
     "area": 2,
     "areaHectares": 0.0,
     "videoUrl": ""
+  },
+  {
+    "id": "casa-barrio-villa-nelly",
+    "images": [
+      "Images/propiedades/casa-barrio-villa-nelly/3cdde63f2b0b4dc8a09a2ea54b7af856.jpeg",
+      "Images/propiedades/casa-barrio-villa-nelly/a6d5a7412615428cbb9027dae373637b.jpeg",
+      "Images/propiedades/casa-barrio-villa-nelly/56cb14b00e364d32bfadda0ff0c13141.jpeg",
+      "Images/propiedades/casa-barrio-villa-nelly/b2779f6bfd3e421984ef62fbf581be17.jpeg",
+      "Images/propiedades/casa-barrio-villa-nelly/cbf57e4755e942ca84356dd136acf0e2.jpeg"
+    ],
+    "referenceCode": "000045",
+    "title": "Casa Barrio Villa Nelly",
+    "department": "Tolima",
+    "city": "Carmen de apicala",
+    "type": "Casa",
+    "price": 105000000,
+    "summary": "Se vende casa estrato 2 en el barrio villa nelly",
+    "details": "cuenta con 2 habitaciones, 1 baño, 1 patio, gas natural, luz, alcantarillado y acueducto. Libre de hipoteca e impuestos al día.",
+    "titleEn": "House for sale in the Villa Nelly neighborhood (socioeconomic stratum 2)",
+    "summaryEn": "It features 2 bedrooms, 1 bathroom, and a patio; it has natural gas, electricity, sewage, and water supply. It is free of mortgages, and all taxes are up to date.",
+    "departmentEn": "Tolima",
+    "cityEn": "Carmen de apicala",
+    "typeEn": "House",
+    "detailsEn": "House for sale in the Villa Nelly neighborhood (socioeconomic stratum 2)\nIt features 2 bedrooms, 1 bathroom, and a patio; it has natural gas, electricity, sewage, and water supply. It is free of mortgages, and all taxes are up to date.",
+    "bedrooms": 2,
+    "bathrooms": 0,
+    "area": 82,
+    "areaHectares": 0.0,
+    "videoUrl": ""
   }
 ]
