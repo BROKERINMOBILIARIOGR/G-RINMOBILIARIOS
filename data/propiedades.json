@@ -1159,5 +1159,34 @@
     "area": 82,
     "areaHectares": 0.0,
     "videoUrl": ""
+  },
+  {
+    "id": "casa-en-valles-del-carmen",
+    "images": [
+      "Images/propiedades/casa-en-valles-del-carmen/1facb3f3aad945fcb54e1f41dcee40fe.jpg",
+      "Images/propiedades/casa-en-valles-del-carmen/7d37111e913d40258cb16646a6da4055.jpg",
+      "Images/propiedades/casa-en-valles-del-carmen/a4a105bef3964531aae4d2e2461c6538.jpg",
+      "Images/propiedades/casa-en-valles-del-carmen/a8ea09cede584f7499282deda372c434.jpg",
+      "Images/propiedades/casa-en-valles-del-carmen/37504e7cf2f1491b9409296c93751ac2.jpg"
+    ],
+    "referenceCode": "000046",
+    "title": "Casa en Valles del Carmen",
+    "department": "Tolima",
+    "city": "Carmen de apicala",
+    "type": "Casa lote",
+    "price": 105000000,
+    "summary": "Casa de dos pisos, campestre. ubicada a 10 minutos del casco urbano",
+    "details": "Casa campestre en la zona rural del carmen de Apicalá. ubicada a 10 minutos del casco urbano, ideal para descansar y desconectarse de la rutina. ubicada en el condominio valle del carmen.\nel lote tiene 10*13 y un area construida de 52 metros cuadrados.\n\nse entrega con punto de agua, punto de luz, planos, licencias y escritura porcentual.\n\ncuenya con luces alimentada por paneles solares, y un techo corredizo en la terraza.\nelectricida con la empresa celsia\ntanque de agua cerraduras inteligentes y sistema cerrado de seguridad. y conectividad a internet",
+    "titleEn": "valles del carmen",
+    "summaryEn": "Country house in the rural area of ​​Carmen de Apicalá, located 10 minutes from the town center—an ideal spot for relaxing and stepping away from your daily routine. Situated within the Valle del Carmen gated community.\nThe lot measures 10m x 13m, with a built area of ​​52 square meters.\n\nThe property comes with water and electricity connections, architectural plans, permits, and a fractional deed (ownership share).\n\nFeatures include solar-powered lighting and a retractable roof on the terrace.",
+    "departmentEn": "Tolima",
+    "cityEn": "Carmen de apicala",
+    "typeEn": "House",
+    "detailsEn": "Country house in the rural area of ​​Carmen de Apicalá, located 10 minutes from the town center—an ideal spot for relaxing and stepping away from your daily routine. Situated within the Valle del Carmen gated community.\nThe lot measures 10m x 13m, with a built area of ​​52 square meters.\n\nThe property comes with water and electricity connections, architectural plans, permits, and a fractional deed (ownership share).\n\nFeatures include solar-powered lighting and a retractable roof on the terrace.\nElectricity is provided by the utility company Celsia.\nThe property is equipped with a water tank, smart locks, a closed-circuit security system, and internet connectivity.",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 130,
+    "areaHectares": 0.0,
+    "videoUrl": ""
   }
 ]
