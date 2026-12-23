@@ -1182,7 +1182,9 @@
       "Images/propiedades/casa-en-valles-del-carmen/4c8fa42f07424f8198f31ac32455dd49.jpg",
       "Images/propiedades/casa-en-valles-del-carmen/2906fc891f9f44d69574455b0274320a.jpg",
       "Images/propiedades/casa-en-valles-del-carmen/347f022ea9934b7c998f81619f3c4fcf.jpg",
-      "Images/propiedades/casa-en-valles-del-carmen/edce05ada4924f5a9d72b7c80ed0035e.jpg"
+      "Images/propiedades/casa-en-valles-del-carmen/edce05ada4924f5a9d72b7c80ed0035e.jpg",
+      "Images/propiedades/casa-en-valles-del-carmen/8f2c44b0f93a46e3aec0da85feb82829.jpg",
+      "Images/propiedades/casa-en-valles-del-carmen/de6365461a214689adb93d79ef6439c5.jpg"
     ],
     "referenceCode": "000046",
     "title": "Casa en Valles del Carmen",
@@ -1202,6 +1204,6 @@
     "bathrooms": 2,
     "area": 130,
     "areaHectares": 0.0,
-    "videoUrl": ""
+    "videoUrl": "https://www.youtube.com/watch?v=DaYpgXYhWqo"
   }
 ]
