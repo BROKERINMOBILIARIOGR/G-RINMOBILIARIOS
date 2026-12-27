@@ -1212,8 +1212,13 @@
   {
     "id": "casa-en-parques-de-pakistan-4",
     "images": [
+      "Images/propiedades/casa-en-parques-de-pakistan-4/3ec647119700485f9554a4e2ded258fa.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/d2e51c081ef34261934bcecfbd2aaf1b.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/005617e1f8824cb5b0beb91b2f0fa7ca.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/add029ba6581489a9d02a833e5fce1ce.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/3f89c289783e461c90b5b47a0494f0e7.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/1a6b551db6b843f5b4e45b86625826a2.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/6415da653e1a4f24a90035eb739c7340.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/3a98cff0b16e450fa037a7cfe5fe014e.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/ed50913ce45b4858a66c1b7bffccf0d1.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/25acbd7205b34bfd96ae157b4a8c37f4.jpeg",
@@ -1223,21 +1228,16 @@
       "Images/propiedades/casa-en-parques-de-pakistan-4/d336751798ff4032b1916366d17fd32b.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/65c52f6cea284d85ba12a56d057bec2a.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/a95ba492f78e4d549171687714ce7071.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/fc4e2b92150a4524a127dca6c6759b58.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/c2c152b3f608457bbb3d11d4a2df0679.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/add029ba6581489a9d02a833e5fce1ce.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/1a6b551db6b843f5b4e45b86625826a2.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/11515c9d501d49c4b5f6c610fd4be8bf.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/10d3cf5997b14aab99facf75590dba75.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/6d563dd331de42708291433892250cd5.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/8a1cd92d47a74a90b9e002071421ce77.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/9e361b728eeb48f190ff68c609d1c3a6.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/d2e51c081ef34261934bcecfbd2aaf1b.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/60de4a5b0600412691443a21f3ed38eb.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/ea34dddcb0754722ae419e1116a8bb43.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/a20fc2b5458a426dafa7479b8980afcf.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/d007c179c3f64ca681a433222fb910f8.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/6415da653e1a4f24a90035eb739c7340.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/cf041173c78b4440b9abd533ab3192ca.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/50f4236c80d24988b564d60c223f59cd.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/e61df0909ba74397b1cef30708f43a98.jpeg",
@@ -1245,8 +1245,7 @@
       "Images/propiedades/casa-en-parques-de-pakistan-4/89b6b7b67bc444838aac545c105e2212.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/cd7fd35cfb1641c182368aafeff54b78.jpeg",
       "Images/propiedades/casa-en-parques-de-pakistan-4/171f66f0f8844302a0e93e92f355d6e1.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/8084f6ad6fcd4aa2910ad4a05cba7c3e.jpeg",
-      "Images/propiedades/casa-en-parques-de-pakistan-4/3ec647119700485f9554a4e2ded258fa.jpeg"
+      "Images/propiedades/casa-en-parques-de-pakistan-4/8084f6ad6fcd4aa2910ad4a05cba7c3e.jpeg"
     ],
     "referenceCode": "000047",
     "title": "Casa en Parques de Pakistan 4",
@@ -1266,6 +1265,6 @@
     "bathrooms": 3,
     "area": 230,
     "areaHectares": 0.0,
-    "videoUrl": ""
+    "videoUrl": "https://www.youtube.com/watch?v=PjHT2IckDoo"
   }
 ]
