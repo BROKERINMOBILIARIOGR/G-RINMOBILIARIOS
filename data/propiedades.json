@@ -1208,5 +1208,34 @@
     "area": 130,
     "areaHectares": 0.0,
     "videoUrl": "https://www.youtube.com/watch?v=DaYpgXYhWqo"
+  },
+  {
+    "id": "casa-en-parques-de-pakistan-4",
+    "images": [
+      "Images/propiedades/casa-en-parques-de-pakistan-4/005617e1f8824cb5b0beb91b2f0fa7ca.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/3f89c289783e461c90b5b47a0494f0e7.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/3a98cff0b16e450fa037a7cfe5fe014e.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/ed50913ce45b4858a66c1b7bffccf0d1.jpeg",
+      "Images/propiedades/casa-en-parques-de-pakistan-4/25acbd7205b34bfd96ae157b4a8c37f4.jpeg"
+    ],
+    "referenceCode": "000047",
+    "title": "Casa en Parques de Pakistan 4",
+    "department": "Tolima",
+    "city": "Flandes",
+    "type": "Casa",
+    "price": 380000000,
+    "summary": "Se vende hermosa casa en parques de Pakistan 4",
+    "details": "Se vende hermosa casa en parque de Pakistan 4 ubicada en el municipio de Flandes Tolima. libre de hipoteca e impuestos al día, cuenta con escritura pública individual, se vende a puerta cerrada; muebles, electrodomésticos y demás.\nla casa cuenta con un local que genera 1 millón en arriendo mensual",
+    "titleEn": "House in Parques de Pakistan 4",
+    "summaryEn": "Beautiful house for sale in Parques de Pakistan 4",
+    "departmentEn": "Tolima",
+    "cityEn": "Flandes",
+    "typeEn": "House",
+    "detailsEn": "Beautiful house for sale in the Parque de Pakistán 4 neighborhood, located in the municipality of Flandes, Tolima. The property is free of mortgages, all taxes are paid up to date, and it has an individual public deed. It is being sold fully furnished—including furniture, appliances, and other items.\nThe house also includes a commercial space that generates 1 million [COP] in monthly rental income.",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 230,
+    "areaHectares": 0.0,
+    "videoUrl": ""
   }
 ]
